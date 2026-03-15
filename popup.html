@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Claude Code Viewer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Claude Code Viewer</h1>
+      <button id="selectDirBtn">选择目录</button>
+    </header>
+
+    <main>
+      <div id="status"></div>
+
+      <!-- 会话列表视图 -->
+      <div id="sessionListView">
+        <div id="sessionList"></div>
+      </div>
+
+      <!-- 消息详情视图 -->
+      <div id="messageView" style="display: none;">
+        <div class="message-header">
+          <button id="backBtn" class="back-button">← 返回</button>
+          <h2 id="sessionTitle"></h2>
+        </div>
+        <div id="messageList"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
